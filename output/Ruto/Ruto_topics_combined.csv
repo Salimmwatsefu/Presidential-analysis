@@ -1,0 +1,6 @@
+topic_id,words
+0,"0.001*""<number>"" + 0.001*""kenya"" + 0.001*""nation"" + 0.000*""william"" + 0.000*""state"" + 0.000*""president"" + 0.000*""forces"" + 0.000*""address"""
+1,"0.001*""<number>"" + 0.001*""kenya"" + 0.001*""nation"" + 0.001*""address"" + 0.001*""cgh"" + 0.001*""defence"" + 0.000*""national"" + 0.000*""state"""
+2,"0.046*""<number>"" + 0.013*""kenya"" + 0.010*""nation"" + 0.007*""state"" + 0.007*""address"" + 0.006*""president"" + 0.006*""forces"" + 0.006*""defence"""
+3,"0.002*""<number>"" + 0.001*""kenya"" + 0.001*""nation"" + 0.001*""state"" + 0.001*""address"" + 0.001*""ruto"" + 0.001*""forces"" + 0.001*""william"""
+4,"0.001*""<number>"" + 0.001*""kenya"" + 0.001*""nation"" + 0.001*""william"" + 0.000*""national"" + 0.000*""address"" + 0.000*""excellency"" + 0.000*""ruto"""
