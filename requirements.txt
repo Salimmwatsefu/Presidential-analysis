@@ -1,0 +1,22 @@
+# PDF handling
+pymupdf
+pdfplumber
+pdf2image
+pytesseract
+pillow
+opencv-python
+
+# NLP and text cleaning
+nltk
+spacy
+clean-text
+unidecode
+gensim
+scikit-learn
+transformers
+torch
+
+# Visualization
+wordcloud
+matplotlib
+seaborn
